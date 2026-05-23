@@ -1,0 +1,154 @@
+:root {
+  color-scheme: light;
+  --color-primary: #155e63;
+  --color-secondary: #243447;
+  --color-accent: #d89922;
+  --color-bg: #f7f9f8;
+  --color-surface: #ffffff;
+  --color-muted: #eef4f3;
+  --color-border: #d9e4e2;
+  --color-text: #172026;
+  --color-subtle: #5f6f73;
+  --shadow-soft: 0 18px 50px rgba(24, 43, 51, 0.08);
+  --radius-card: 8px;
+  --container: 1120px;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  margin: 0;
+  background: var(--color-bg);
+  color: var(--color-text);
+  font-family:
+    Inter, ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI",
+    sans-serif;
+  line-height: 1.5;
+}
+
+a {
+  color: inherit;
+  text-decoration: none;
+}
+
+.container {
+  width: min(100% - 32px, var(--container));
+  margin-inline: auto;
+}
+
+.section {
+  padding: 72px 0;
+}
+
+.section-muted {
+  background: var(--color-muted);
+}
+
+.section-header {
+  max-width: 680px;
+  margin-bottom: 32px;
+}
+
+.section-eyebrow,
+.hero-eyebrow,
+.card-eyebrow {
+  display: inline-flex;
+  align-items: center;
+  color: var(--color-primary);
+  font-size: 0.78rem;
+  font-weight: 700;
+  letter-spacing: 0;
+  text-transform: uppercase;
+}
+
+h1,
+h2,
+h3,
+p {
+  margin-top: 0;
+}
+
+h1 {
+  margin-bottom: 18px;
+  font-size: clamp(2.25rem, 8vw, 4.75rem);
+  line-height: 0.98;
+  letter-spacing: 0;
+}
+
+h2 {
+  margin-bottom: 14px;
+  font-size: clamp(1.85rem, 5vw, 3rem);
+  line-height: 1.08;
+  letter-spacing: 0;
+}
+
+h3 {
+  margin-bottom: 10px;
+  font-size: 1.05rem;
+  line-height: 1.25;
+}
+
+p {
+  color: var(--color-subtle);
+}
+
+.button {
+  display: inline-flex;
+  min-height: 44px;
+  align-items: center;
+  justify-content: center;
+  border: 1px solid transparent;
+  border-radius: 999px;
+  padding: 0 18px;
+  font-weight: 700;
+  transition:
+    background-color 180ms ease,
+    border-color 180ms ease,
+    color 180ms ease,
+    transform 180ms ease;
+}
+
+.button:hover,
+.button:focus-visible {
+  transform: translateY(-1px);
+}
+
+.button:focus-visible,
+.nav-link:focus-visible,
+.footer-links a:focus-visible,
+.brand:focus-visible {
+  outline: 3px solid rgba(216, 153, 34, 0.45);
+  outline-offset: 4px;
+}
+
+.button-primary {
+  background: var(--color-primary);
+  color: #ffffff;
+}
+
+.button-secondary,
+.button-ghost {
+  border-color: var(--color-border);
+  background: #ffffff;
+  color: var(--color-secondary);
+}
+
+.button-ghost {
+  background: transparent;
+}
+
+@media (min-width: 760px) {
+  .section {
+    padding: 92px 0;
+  }
+
+  .container {
+    width: min(100% - 48px, var(--container));
+  }
+}
